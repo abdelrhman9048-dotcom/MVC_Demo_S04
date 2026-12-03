@@ -1,8 +1,8 @@
-﻿using MVC_S3.Entites;
+﻿using MVC_Demo_S04.Entites;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace MVC_S3.Configurations
+namespace MVC_Demo_S04.Configurations
 {
     public class PlanConfigurations : IEntityTypeConfiguration<Plan>
     {
@@ -10,6 +10,9 @@ namespace MVC_S3.Configurations
         {
 
             builder.Property(x => x.CreatedAt).HasDefaultValueSql("GETDATE()");
+
+            builder.Property(x => x.Price)
+                .HasPrecision(18, 2);
 
             builder.ToTable(t =>
             t.HasCheckConstraint(

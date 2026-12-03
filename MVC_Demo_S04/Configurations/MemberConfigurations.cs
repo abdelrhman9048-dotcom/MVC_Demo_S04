@@ -1,8 +1,8 @@
-﻿using MVC_S3.Entites;
+﻿using MVC_Demo_S04.Entites;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace MVC_S3.Configurations
+namespace MVC_Demo_S04.Configurations
 {
     public class MemberConfigurations : GymUserConfigurations<Member> , IEntityTypeConfiguration<Member>
     {

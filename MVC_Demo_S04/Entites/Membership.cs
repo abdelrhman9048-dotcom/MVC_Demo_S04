@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace MVC_S3.Entites
+namespace MVC_Demo_S04.Entites
 {
     public class Membership : BaseEntity
     {

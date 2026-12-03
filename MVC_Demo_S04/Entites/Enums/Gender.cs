@@ -1,4 +1,4 @@
-﻿namespace MVC_S3.Entites.Enums
+﻿namespace MVC_Demo_S04.Entites.Enums
 {
     public enum Gender
     {

@@ -1,4 +1,4 @@
-﻿namespace MVC_S3.ViewModels
+﻿namespace MVC_Demo_S04.ViewModels.Plans
 {
     public class PlanViewModel
     {

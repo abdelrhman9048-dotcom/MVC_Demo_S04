@@ -1,8 +1,8 @@
-using MVC_S3.Models;
+using MVC_Demo_S04.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 
-namespace MVC_S3.Controllers
+namespace MVC_Demo_S04.Controllers
 {
     public class HomeController : Controller
     {

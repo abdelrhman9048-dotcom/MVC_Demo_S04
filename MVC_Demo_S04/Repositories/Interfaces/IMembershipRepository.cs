@@ -1,7 +1,7 @@
-﻿using MVC_S3.Entites;
+﻿using MVC_Demo_S04.Entites;
 using System.Linq.Expressions;
 
-namespace MVC_S3.Repositories.Interfaces
+namespace MVC_Demo_S04.Repositories.Interfaces
 {
     public interface IMembershipRepository
     {

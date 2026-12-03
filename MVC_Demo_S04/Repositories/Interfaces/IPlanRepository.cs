@@ -1,6 +1,6 @@
-﻿using MVC_S3.Entites;
+﻿using MVC_Demo_S04.Entites;
 
-namespace MVC_S3.Repositories.Interfaces
+namespace MVC_Demo_S04.Repositories.Interfaces
 {
     public interface IPlanRepository
     {

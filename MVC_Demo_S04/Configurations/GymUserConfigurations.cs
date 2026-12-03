@@ -1,8 +1,8 @@
-﻿using MVC_S3.Entites;
+﻿using MVC_Demo_S04.Entites;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace MVC_S3.Configurations
+namespace MVC_Demo_S04.Configurations
 {
     public class GymUserConfigurations<T> : IEntityTypeConfiguration<T> where T : GymUser
     {
@@ -21,8 +21,8 @@ namespace MVC_S3.Configurations
             builder.HasIndex(x => x.Phone).IsUnique();
 
             builder.ToTable(T =>
-            { 
-            T.HasCheckConstraint("GymUser_EmailCheck", "Email LIKE '_%@_% ._ %'");
+            {
+            T.HasCheckConstraint("GymUser_EmailCheck", "Email LIKE '_%@_%._%'");
                 T.HasCheckConstraint("GymUser_PhoneCheck", "LEN(Phone) = 11 AND (Phone LIKE '010%' OR Phone LIKE '011%' OR Phone LIKE '012%' OR Phone LIKE '015%')");
             });
 

@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace MVC_S3.Migrations
+namespace MVC_Demo_S04.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration
@@ -32,7 +32,7 @@ namespace MVC_S3.Migrations
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Members", x => x.Id);
-                    table.CheckConstraint("GymUser_EmailCheck", "Email LIKE '_%@_% ._ %'");
+                    table.CheckConstraint("GymUser_EmailCheck", "Email LIKE '_%@_%._%'");
                     table.CheckConstraint("GymUser_PhoneCheck", "LEN(Phone) = 11 AND (Phone LIKE '010%' OR Phone LIKE '011%' OR Phone LIKE '012%' OR Phone LIKE '015%')");
                 });
 
@@ -78,7 +78,7 @@ namespace MVC_S3.Migrations
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Trainers", x => x.Id);
-                    table.CheckConstraint("GymUser_EmailCheck1", "Email LIKE '_%@_% ._ %'");
+                    table.CheckConstraint("GymUser_EmailCheck1", "Email LIKE '_%@_%._%'");
                     table.CheckConstraint("GymUser_PhoneCheck1", "LEN(Phone) = 11 AND (Phone LIKE '010%' OR Phone LIKE '011%' OR Phone LIKE '012%' OR Phone LIKE '015%')");
                 });
 

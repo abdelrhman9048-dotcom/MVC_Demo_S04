@@ -1,10 +1,10 @@
 ﻿// PlanRepository.cs
 using Microsoft.EntityFrameworkCore;
-using MVC_S3.Contexts;
-using MVC_S3.Entites;
-using MVC_S3.Repositories.Interfaces;
+using MVC_Demo_S04.Contexts;
+using MVC_Demo_S04.Entites;
+using MVC_Demo_S04.Repositories.Interfaces;
 
-namespace MVC_S3.Repositories.Classes
+namespace MVC_Demo_S04.Repositories.Classes
 {
     public class PlanRepository : IPlanRepository
     {

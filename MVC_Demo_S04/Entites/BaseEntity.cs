@@ -1,4 +1,4 @@
-﻿namespace MVC_S3.Entites
+﻿namespace MVC_Demo_S04.Entites
 {
     public abstract class BaseEntity
     {

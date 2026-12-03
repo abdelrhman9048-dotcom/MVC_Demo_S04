@@ -1,6 +1,6 @@
-﻿using MVC_S3.Entites.Enums;
+﻿using MVC_Demo_S04.Entites.Enums;
 
-namespace MVC_S3.Entites
+namespace MVC_Demo_S04.Entites
 {
     public abstract class GymUser : BaseEntity
     {
